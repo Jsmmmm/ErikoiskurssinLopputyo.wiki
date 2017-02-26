@@ -3,5 +3,12 @@ Idea for this project i got from The University of Vaasa's special course of pro
 Application is made using Java and JavaFX.
 Application is not ready yet.
 
+![](http://imgur.com/ETjfihv)
 
+![](http://imgur.com/lG9Wuaz)
 
+![](http://imgur.com/HzkJNJt)
+
+![](http://imgur.com/48Sc5Ko)
+
+![](http://imgur.com/zr6y009)
