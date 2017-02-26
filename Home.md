@@ -1,6 +1,6 @@
-This program is desktop application that works as tracking software for competition with different sports and competitors.
-Idea for this project i got from The University of Vaasa's special course of programming.
-Application is made using Java and JavaFX.
+This personal project is java desktop application that works as tracking software for tournament kind of competitions with different kinds of sports and competitors.
+The idea for this project i got from special course of programming of The University of Vaasa.
+Application is made by using Java and JavaFX.
 Application is not ready yet.
 
 http://imgur.com/a/OFMCD
