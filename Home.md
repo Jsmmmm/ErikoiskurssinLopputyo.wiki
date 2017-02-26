@@ -5,7 +5,7 @@ Application is not ready yet.
 
 ![](http://imgur.com/ETjfihv)
 
-![](http://imgur.com/lG9Wuaz)
+http://imgur.com/lG9Wuaz
 
 ![](http://imgur.com/HzkJNJt)
 
