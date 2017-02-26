@@ -7,8 +7,8 @@ Application is not ready yet.
 
 ![](http://i.imgur.com/lG9Wuaz.png)
 
-![](http://imgur.com/HzkJNJt)
+![](http://i.imgur.com/HzkJNJt.png)
 
-![](http://imgur.com/48Sc5Ko)
+![](http://i.imgur.com/48Sc5Ko.png)
 
-![](http://imgur.com/zr6y009)
+![](http://i.imgur.com/zr6y009.png)
